@@ -1,0 +1,22 @@
+{
+  "changed": true,
+  "msg": "All items completed",
+  "results": [
+    {
+      "New Value": "USERNAME=xxxx LOCK_DATE= EXPIRY_DATE= DEFAULT_TABLESPACE=xxxx TEMPORARY_TABLESPACE=xxxx PROFILE=xxxx",
+      "ansible_loop_var": "item",
+      "changed": 1,
+      "failed": 0,
+      "item": {
+        "default_tablespace": "xxxx",
+        "password": "xxxxx",
+        "profile": "xxxxx",
+        "status1": "OPEN",
+        "status2": "",
+        "temporary_tablespace": "xxxxx",
+        "username": "xxxxx"
+      }
+    }
+  ],
+  "skipped": false
+}
